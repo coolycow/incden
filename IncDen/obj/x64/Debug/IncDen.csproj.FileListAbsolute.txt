@@ -1,0 +1,10 @@
+e:\Programming\IncDen\IncDen\bin\x64\Debug\IncDen.exe.config
+e:\Programming\IncDen\IncDen\bin\x64\Debug\IncDen.exe
+e:\Programming\IncDen\IncDen\bin\x64\Debug\IncDen.pdb
+e:\Programming\IncDen\IncDen\obj\x64\Debug\IncDen.MainForm.resources
+e:\Programming\IncDen\IncDen\obj\x64\Debug\IncDen.Properties.Resources.resources
+e:\Programming\IncDen\IncDen\obj\x64\Debug\IncDen.csproj.GenerateResource.Cache
+e:\Programming\IncDen\IncDen\obj\x64\Debug\IncDen.csproj.CoreCompileInputs.cache
+e:\Programming\IncDen\IncDen\obj\x64\Debug\IncDen.exe
+e:\Programming\IncDen\IncDen\obj\x64\Debug\IncDen.pdb
+e:\Programming\IncDen\IncDen\obj\x64\Debug\IncDen.csprojResolveAssemblyReference.cache
